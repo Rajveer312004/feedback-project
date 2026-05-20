@@ -21,7 +21,7 @@ const handleSubmit = async (e) => {
 
   try {
     const response = await axios.post(
-      "http://localhost:5000/api/feedback",
+      "https://feedback-project-api.onrender.com/api/feedback",
       formData
     );
 
@@ -36,7 +36,6 @@ const handleSubmit = async (e) => {
 
   } catch (error) {
     console.log(error);
-
     alert("Something went wrong");
   }
 };
